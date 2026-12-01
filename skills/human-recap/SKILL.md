@@ -1,6 +1,6 @@
 ---
 name: human-recap
-description: Use when the user explicitly asks for a plain-language recap, says "human recap", "summarize what you did", "explain it like a human", or asks for a proposal or piece of work to be explained in their terms. Never runs on its own — only when the user asks for it.
+description: Use when the user explicitly asks for a plain-language recap, says "human recap", "summarize what you did", "explain it like a human", or invokes human-recap with no arguments to have the latest response explained. Never runs on its own — only when the user asks for it.
 ---
 
 # Human Recap
@@ -39,6 +39,16 @@ each under its own divider. Nothing else.**
 2. **Explanation of a proposed solution** — Situation = current state and
    the goal; Decisions = the options and the recommendation with reasons;
    Actions = what will be done if approved; Open risks = what could go wrong.
+
+## Bare invocation (no arguments)
+
+When this skill is invoked with no text: explain-mode, then stop. Take the
+most recent message you (the AI) sent in this conversation and explain it in
+free-flowing plain English — no headings, no bullet lists, no four-section
+recap. Use the tone contract below. Cover what happened or was proposed, the
+important choices and their reasons, and anything risky or unfinished. Ask no
+questions. If the conversation has no prior AI message, say there is nothing
+to explain yet and stop.
 
 ## Tone contract
 

@@ -55,6 +55,20 @@ npx skills add taskinnasif144/agent-skills --skill verified-research
 
 Ask: "Is LeetCode still relevant for interviews in 2026?" The skill grills you about your target role and market first, researches the question, challenges its own findings, and returns a checked answer with sources, readable in about 5 minutes.
 
+## human-recap
+
+Turns an AI session into a human recap: one sectioned chat message with Situation, Decisions (each with its reason), Actions, and Open risks — conversational, jargon glossed, shorter than the conversation. Works both for work just completed and for a proposed solution. Runs only when you ask for it.
+
+### Install
+
+```bash
+npx skills add taskinnasif144/agent-skills --skill human-recap
+```
+
+### Example
+
+Ask: "Give me a human recap" after a fix, or when the AI proposes an architecture — you get four headings you can read once to decide approve, reject, or ask more.
+
 ### Adding more skills
 
 Drop new skills under `skills/<skill-name>/SKILL.md` (folder name matches the `name:` frontmatter). The `npx skills` CLI discovers them automatically.

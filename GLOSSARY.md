@@ -27,3 +27,7 @@ _Avoid_: important question, big decision
 **Targeted search**:
 A lightweight research run of the targeted-search skill: one light interview round, three angle-searchers, a 150 to 300 word chat summary.
 _Avoid_: quick search, web search
+
+**Human recap**:
+A four-section plain-English chat message (Situation, Decisions, Actions, Open risks) produced by the human-recap skill. Covers completed work or a proposed solution.
+_Avoid_: plain summary, plain-English summary, layman summary

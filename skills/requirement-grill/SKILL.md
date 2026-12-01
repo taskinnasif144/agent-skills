@@ -1,6 +1,6 @@
 ---
 name: requirement-grill
-description: Turn a rough feature idea into a confirmed requirements summary, or — when invoked with no arguments — explain the most recent response in plain English. Use when the user invokes requirement-grill with or without an idea. User-invoked only.
+description: Turn a rough feature idea into a confirmed requirements summary. Use when the user invokes requirement-grill with or without an idea. User-invoked only.
 disable-model-invocation: true
 ---
 
@@ -15,7 +15,7 @@ Turn a rough software idea into a clear requirements summary. You do not design 
 ## Step 1 — Get the rough idea
 
 - If the skill was invoked with text, that text is the rough idea.
-- If invoked with no text: **explain mode — then stop.** Take the most recent message you (the AI) sent in this conversation and explain it to the user in plain English. Free-flowing prose: no headings, no bullet lists. Talk like a teammate — short sentences, everyday words, gloss any technical term in a few words. Cover what happened or what was proposed, what the important choices were, and anything risky or unfinished. Ask no questions. Do not run Steps 2–7.
+- If invoked with no text: first question-tool question — “Paste your rough idea.”
 
 ## Step 2 — Gap-filling rounds (question tool only)
 
